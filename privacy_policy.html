@@ -47,7 +47,9 @@
     <li><strong>通知（POST_NOTIFICATIONS）</strong>：設定した時刻にお知らせを表示するため。</li>
     <li><strong>正確なアラーム（SCHEDULE_EXACT_ALARM）</strong>：省電力モード中でも設定した時刻通りにアラームを鳴らすため。</li>
     <li><strong>全画面表示（USE_FULL_SCREEN_INTENT）</strong>：ロック画面や画面消灯時にアラーム画面を大きく表示するため。</li>
+    <li><strong>他のアプリの上に表示（SYSTEM_ALERT_WINDOW）</strong>：端末を使用中でも設定時刻にアラーム画面を自動で表示するため。</li>
     <li><strong>フォアグラウンドサービス（FOREGROUND_SERVICE / FOREGROUND_SERVICE_SYSTEM_EXEMPTED）</strong>：端末使用中でもアラーム音と振動を確実に再生するため。</li>
+    <li><strong>スリープ解除維持（WAKE_LOCK）</strong>：設定時刻に確実にアラームを起動・再生するため。</li>
     <li><strong>バイブレーション（VIBRATE）</strong>：アラーム鳴動時の振動およびボタン押下時の触覚フィードバックのため。</li>
     <li><strong>起動完了の検知（RECEIVE_BOOT_COMPLETED）</strong>：端末再起動後にアラーム予約を自動復旧するため。</li>
   </ul>
@@ -80,7 +82,9 @@
     <li><strong>Notifications (POST_NOTIFICATIONS)</strong>: To show reminder notifications at scheduled times.</li>
     <li><strong>Exact Alarms (SCHEDULE_EXACT_ALARM)</strong>: To trigger reminders accurately on time even in battery-saving modes.</li>
     <li><strong>Full-Screen Intent (USE_FULL_SCREEN_INTENT)</strong>: To display the large alarm screen over the lock screen.</li>
+    <li><strong>Display Over Other Apps (SYSTEM_ALERT_WINDOW)</strong>: To automatically bring the alarm screen to the foreground when a scheduled time arrives while using the device.</li>
     <li><strong>Foreground Service (FOREGROUND_SERVICE / FOREGROUND_SERVICE_SYSTEM_EXEMPTED)</strong>: To reliably play alarm sound and vibration when a scheduled alarm fires.</li>
+    <li><strong>Wake Lock (WAKE_LOCK)</strong>: To keep the device awake briefly while triggering and ringing an alarm.</li>
     <li><strong>Vibration (VIBRATE)</strong>: For alarm vibration and tactile button press feedback.</li>
     <li><strong>Boot Completed (RECEIVE_BOOT_COMPLETED)</strong>: To automatically restore scheduled alarms after device restart.</li>
   </ul>
